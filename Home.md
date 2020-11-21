@@ -6,8 +6,8 @@ Due to the changing time frame, not all requirements were met, but it should be 
 
 ### Source
 Both the frontend and backend can be found on Github by clicking on their respective links below.
-* [frontend](https://github.com/ParkerMc/Weather-Warning-App-Frontend)
-* [backend](https://github.com/ParkerMc/Weather-Warning-App-Backend)
+* [Frontend](https://github.com/ParkerMc/Weather-Warning-App-Frontend)
+* [Backend](https://github.com/ParkerMc/Weather-Warning-App-Backend)
 
 
 ### Deployment/Release Info
