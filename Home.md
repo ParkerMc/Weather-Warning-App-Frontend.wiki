@@ -14,4 +14,4 @@ Both the frontend and backend can be found on Github by clicking on their respec
 ### Deployment/Release Info
 The current hosted version of the app is located [here](https://wwarning.parkermc.net/) but must be viewed on a mobile device or on a desktop with the mobile development mode enabled.
 
-Due to limited time, there is only an Android app so far, the downloadable APK can be found [here](https://github.com/ParkerMc/Weather-Warning-App-Frontend/releases).
+Due to limited time, there is only an Android app so far, the downloadable APK can be found [here](http://github.com/ParkerMc/Weather-Warning-App-Frontend/releases/latest/download/Weather_Warning.apk).
