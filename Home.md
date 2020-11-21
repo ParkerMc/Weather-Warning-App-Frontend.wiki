@@ -1,7 +1,8 @@
 # Weather Warning App
 Welcome to the Weather Warning App assignment source and deployment page.
 
-Due to the changing time frame, not all requirements were met, but it should be satisfactory given the conditions.
+Due to the changing time frame, not all requirements were met, but it should be satisfactory given the conditions.  
+For example, at the moment the backend stores all data as JSON, and while that is ok as passwords are hashed, with too much data the backend will easily be overloaded.
 
 
 ### Source
